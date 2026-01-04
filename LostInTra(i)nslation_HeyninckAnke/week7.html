@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+  <nav class="dropdown-nav">
+  <button class="dropbtn">Week navigatie ▼</button>
+  <div class="dropdown-content">
+    <a href="week1.html">Week 1</a>
+    <a href="week2.html">Week 2</a>
+    <a href="week3.html">Week 3</a>
+    <a href="week4.html">Week 4</a>
+    <a href="week5.html">Week 5</a>
+    <a href="week6.html">Week 6</a>
+    <a href="week7.html">Week 7</a>
+    <a href="week8.html">Week 8</a>
+  </div>
+</nav>
+
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Week 7 – Figma</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Dark mode toggle -->
+  <button id="darkToggle" class="dark-toggle">Dark mode</button>
+
+  <!-- Container met fade-in animatie -->
+  <div class="container fade-in">
+    <h1>Week 7 - Ontwerp telefoon</h1>
+    <p>
+      In deze week heb ik de overige telefoonschermen ontworpen en uitgewerkt.
+      Hiermee is het volledige ontwerp van de mobiele versie compleet geworden.
+      Tijdens het maken van deze schermen heb ik gelet op een logische gebruikersflow, zodat de app overzichtelijk en gebruiksvriendelijk blijft.
+      Daarnaast heb ik ervoor gezorgd dat de stijl en functionaliteit consistent zijn met de eerder gemaakte schermen, zodat alles één geheel vormt en goed aansluit bij het oorspronkelijke ontwerpconcept.
+    </p>
+
+    <h2>Afbeeldingen</h2>
+        <div class="image-gallery">
+      <img src="images/nl_6.png" alt="wagonindezling" onclick="openLightbox(this)">
+      <img src="images/nl_7.png" alt="overzichtscherm" onclick="openLightbox(this)">
+      <img src="images/nl_8.png" alt="peronscherm" onclick="openLightbox(this)">
+      <img src="images/nl_9.png" alt="peronscherm" onclick="openLightbox(this)">
+      <img src="images/nl_10.png" alt="peronscherm" onclick="openLightbox(this)">
+    </div>
+<div id="lightbox" onclick="closeLightbox()">
+  <img id="lightbox-img">
+</div>
+
+    <!-- Sticky terug-knop -->
+    <a href="index.html" class="back-button">← Terug naar overzicht</a>
+  </div>
+ <script src="java.js"></script>
+ <footer class="footer">
+  <p class="footer-info">Heyninck Anke · 1GDM1</p>
+
+  <a
+    href="https://github.com/BPCourses/BP_HTML_10TWND"
+    class="github-button"
+    target="_blank"
+    rel="noopener"
+  >
+    Bekijk source on GitHub
+  </a>
+</footer>
+</body>
+</html>

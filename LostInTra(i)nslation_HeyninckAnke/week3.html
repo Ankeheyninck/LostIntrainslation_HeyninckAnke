@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+
+
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Week 3 - Figma prototype</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <nav class="dropdown-nav">
+  <button class="dropbtn">Week navigatie ▼</button>
+  <div class="dropdown-content">
+    <a href="week1.html">Week 1</a>
+    <a href="week2.html">Week 2</a>
+    <a href="week3.html">Week 3</a>
+    <a href="week4.html">Week 4</a>
+    <a href="week5.html">Week 5</a>
+    <a href="week6.html">Week 6</a>
+    <a href="week7.html">Week 7</a>
+    <a href="week8.html">Week 8</a>
+  </div>
+</nav>
+  <!-- Dark mode toggle -->
+  <button id="darkToggle" class="dark-toggle">Dark mode</button>
+
+  <!-- Container met fade-in animatie -->
+  <div class="container fade-in">
+    <h1>Week 3 - Figma prototype</h1>
+    <p>
+      Ik heb mijn low-fidelity schetsen omgezet in een prototype op figma. Hierdoor werd het ontwerp echt duidelijk. Ik heb hier ook de interactie in gestoken dat het om de 20 seconden van taal veranderd.
+      De kleuren oogden lichter dan op mijn Ipad en dit zal ik dus nog eens herdenken. 
+    </p>
+    <p>
+      Het Design blijft minimalistisch en alle doelen die ik orgineel in gedachten had worden behaald.
+      Alleen vind ik het nu te saai. Er mag iets bijkomen dat het Belgisch maakt want we mogen trots zijn op ons land!
+    </p>
+
+    <h2>Afbeeldingen</h2>
+    <div class="image-gallery">
+      <img src="images/protoWagon.png" alt="prototype wagonindezling" onclick="openLightbox(this)">
+      <img src="images/ProtoOverzicht.png" alt="prototype overzichtscherm" onclick="openLightbox(this)">
+      <img src="images/protoperonscherm.png" alt="prototype peronscherm" onclick="openLightbox(this)">
+    </div>
+    <!-- Lightbox -->
+<div id="lightbox" onclick="closeLightbox()">
+  <img id="lightbox-img">
+</div>
+
+    <!-- Sticky terug-knop -->
+    <a href="index.html" class="back-button">← Terug naar overzicht</a>
+  </div>
+ <script src="java.js"></script>
+ <footer class="footer">
+  <p class="footer-info">Heyninck Anke · 1GDM1</p>
+
+  <a
+    href="https://github.com/BPCourses/BP_HTML_10TWND"
+    class="github-button"
+    target="_blank"
+    rel="noopener"
+  >
+    Bekijk source on GitHub
+  </a>
+</footer>
+</body>
+</html>

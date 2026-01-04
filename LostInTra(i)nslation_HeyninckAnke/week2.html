@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Week 2 - Low-fidelity</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Dark mode toggle -->
+  <button id="darkToggle" class="dark-toggle">Dark mode</button>
+
+  <!-- Dropdown navigatie -->
+  <nav class="dropdown-nav">
+    <button class="dropbtn">Week navigatie ▼</button>
+    <div class="dropdown-content">
+      <a href="week1.html">Week 1</a>
+      <a href="week2.html">Week 2</a>
+      <a href="week3.html">Week 3</a>
+      <a href="week4.html">Week 4</a>
+      <a href="week5.html">Week 5</a>
+      <a href="week6.html">Week 6</a>
+      <a href="week7.html">Week 7</a>
+      <a href="week8.html">Week 8</a>
+    </div>
+  </nav>
+
+  <!-- Container met fade-in animatie -->
+  <div class="container fade-in">
+    <h1>Week 2 - Low-fidelity</h1>
+
+    <p>
+      Deze week heb ik mijn beste schetsen omgezet naar een betere low-fidelity schets, zodat je uit de schetsen beter kan afleiden wat ik bedoel.
+    </p>
+
+    <p>
+      Ik heb voor deze 3 borden gekozen omdat ze het duidelijkste zijn. Hierin kan je het beste de belangrijkste info zien. 
+      Ik heb gekozen voor lichte kleuren zodat het zwarte lettertype duidelijk blijft.
+      Ook heb ik gekozen om de talen op een timer te zetten waardoor om de 20 seconden een andere taal zichtbaar is. 
+      Ik heb besloten om naast Nederlands, Duits en Frans ook Engels toe te voegen, aangezien de meerderheid van de mensen deze taal begrijpt.
+    </p>
+
+    <p>
+      Mijn ontwerpen zijn minimalistisch omdat het belangrijker is om de info te begrijpen dan het ontwerp esthetisch te vinden. 
+      Rechte hoeken, 4 kleuren met licht contrast, rustig lettertype — dit helpt allemaal bij de leesbaarheid van mijn design.
+    </p>
+
+    <h2>Afbeeldingen</h2>
+    <div class="image-gallery">
+      <img src="images/schets4.jpg" alt="schets overzichtscherm" onclick="openLightbox(this)">
+      <img src="images/schets2.jpg" alt="schets wagonindeling" onclick="openLightbox(this)">
+      <img src="images/schets1.jpg" alt="schets peronscherm" onclick="openLightbox(this)">
+
+    </div>
+    <!-- Lightbox -->
+<div id="lightbox" onclick="closeLightbox()">
+  <img id="lightbox-img">
+</div>
+
+    <!-- Sticky terug-knop -->
+    <a href="index.html" class="back-button">← Terug naar overzicht</a>
+  </div>
+
+  <!-- JavaScript -->
+  <script src="java.js"></script>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <p class="footer-info">Heyninck Anke · 1GDM1</p>
+    <a
+      href="https://github.com/BPCourses/BP_HTML_10TWND"
+      class="github-button"
+      target="_blank"
+      rel="noopener"
+    >
+      Bekijk source op GitHub
+    </a>
+  </footer>
+
+</body>
+</html>
+
+
